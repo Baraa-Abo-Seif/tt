@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/home"
+        android:title="Home"
+        android:icon="@drawable/baseline_home_filled_24" /> <!-- Add your icon here -->
+
+    <item
+        android:id="@+id/track"
+        android:title="Track"
+        android:icon="@drawable/baseline_navigation_24" /> <!-- Add your icon here -->
+
+    <item
+        android:id="@+id/AddPerson"
+        android:title="Add Person"
+        android:icon="@drawable/baseline_person_add_alt_1_24" /> <!-- Add your icon here -->
+
+    <item
+        android:id="@+id/visit"
+        android:title="Visit"
+        android:icon="@drawable/baseline_date_range_24" /> <!-- Add your icon here -->
+
+    <item
+        android:id="@+id/profile"
+        android:title="Profile"
+        android:icon="@drawable/baseline_person_24" /> <!-- Add your icon here -->
+</menu>

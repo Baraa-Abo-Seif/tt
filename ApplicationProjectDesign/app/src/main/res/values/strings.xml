@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">ApplicationProjectDesign</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="alzheimer_aid">Alzheimer Aid</string>
+    <string name="brother" />
+    <string name="first_community_member" />
+    <string name="aya_ahmed" />
+    <string name="MY_MAP_API_KEY">AIzaSyD9uyev9JNFcX5MM7pJQAH1sQqcKd9jL5o</string>
+    <string-array name="country_codes">
+        <item>+962</item>
+        <item>+966</item>
+        <item>+965</item>
+        <item>+971</item>
+    </string-array>
+</resources>

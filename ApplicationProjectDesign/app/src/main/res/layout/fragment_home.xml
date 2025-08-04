@@ -1,0 +1,891 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".HomeFragment"
+    android:layout_gravity="center_vertical">
+
+    <ScrollView
+        android:id="@+id/scrollView2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:scrollIndicators="right"
+        android:scrollbarStyle="insideOverlay"
+        android:scrollbars="vertical"
+        android:paddingRight="10dp"
+        android:paddingLeft="10dp">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/main"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#DCE1EC">
+
+
+            <!-- Title Text -->
+            <TextView
+                android:layout_width="170dp"
+                android:layout_height="wrap_content"
+                android:textAlignment="center"
+                android:background="@drawable/app_title"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintVertical_bias="0.022" />
+
+            <!-- First CardView with Buttons -->
+
+
+            <ImageButton
+                android:id="@+id/notification_button"
+                android:layout_width="50dp"
+                android:layout_height="@dimen/button_height"
+                android:layout_marginTop="10dp"
+                android:layout_marginEnd="20dp"
+                android:background="?attr/selectableItemBackground"
+                android:contentDescription="Leave me Alone"
+                android:src="@drawable/baseline_notifications_24"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:tint="#226d94" />
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/card_view_with_buttons"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="@dimen/card_margin"
+                app:cardBackgroundColor="@android:color/white"
+                app:cardCornerRadius="@dimen/card_corner_radius"
+                app:cardElevation="4dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/notification_button">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:orientation="horizontal"
+                    android:padding="16dp">
+
+                    <LinearLayout
+                        android:id="@+id/btnAddMedicine"
+                        android:layout_weight="1"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:background="?attr/selectableItemBackground"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:gravity="center"
+                        android:orientation="vertical"
+                        android:padding="@dimen/add_medicine_padding">
+
+                        <FrameLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:background="@drawable/rounded_frame_buttons"
+                            android:padding="@dimen/frame_layout_padding">
+
+                            <ImageView
+                                android:layout_width="50sp"
+                                android:layout_height="50sp"
+                                android:src="@drawable/buttonpill" />
+                        </FrameLayout>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="center_horizontal"
+                            android:paddingTop="@dimen/text_padding_top"
+                            android:text="Add\nMedicine"
+                            android:textAlignment="center"
+                            android:textColor="#226d94"
+                            android:textSize="@dimen/text_normal" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/btnAddCareGiver"
+                        android:layout_weight="1"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:background="?attr/selectableItemBackground"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:gravity="center"
+                        android:orientation="vertical"
+                        android:padding="@dimen/add_medicine_padding">
+
+                        <FrameLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:background="@drawable/rounded_frame_buttons2"
+                            android:padding="@dimen/frame_layout_padding">
+
+                            <ImageView
+                                android:layout_width="50sp"
+                                android:layout_height="50sp"
+                                android:src="@drawable/buttonheartplus" />
+                        </FrameLayout>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="center_horizontal"
+                            android:paddingTop="@dimen/text_padding_top"
+                            android:text="Add\nCaregiver"
+                            android:textAlignment="center"
+                            android:textColor="#226d94"
+                            android:textSize="@dimen/text_normal" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/btnSwitchGlasses"
+                        android:layout_weight="1"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:background="?attr/selectableItemBackground"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:gravity="center"
+                        android:orientation="vertical"
+                        android:padding="@dimen/add_medicine_padding">
+
+
+                        <FrameLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:background="@drawable/rounded_frame_buttons3"
+                            android:padding="@dimen/frame_layout_padding">
+
+                            <ImageView
+                                android:layout_width="50sp"
+                                android:layout_height="50sp"
+                                android:scaleType="centerCrop"
+                                android:src="@drawable/buttonswitchglasses" />
+                        </FrameLayout>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="center_horizontal"
+                            android:paddingTop="@dimen/text_padding_top"
+                            android:text="Switch\nGlasses"
+                            android:textAlignment="center"
+                            android:textColor="#226d94"
+                            android:textSize="@dimen/text_normal" />
+                    </LinearLayout>
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Second CardView with Text -->
+            <androidx.cardview.widget.CardView
+                android:id="@+id/secondCard"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="@dimen/second_card_margin"
+                app:cardBackgroundColor="@android:color/white"
+                app:cardCornerRadius="@dimen/second_card_corner_radius"
+                app:cardElevation="@dimen/card_elevation"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/card_view_with_buttons">
+
+                <!-- Outer CardView -->
+                <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="@dimen/card_margin_second_card"
+                    android:background="@drawable/card_border"
+                    app:cardBackgroundColor="#ecf5fc"
+                    app:cardCornerRadius="@dimen/second_card_corner_radius"
+                    app:cardElevation="0dp">
+
+                    <!-- Inner ConstraintLayout for proper centering -->
+                    <androidx.constraintlayout.widget.ConstraintLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/rounded_frame">
+
+                        <!-- FrameLayout with rounded corners background -->
+                        <FrameLayout
+                            android:id="@+id/frameLayout"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:paddingStart="16dp"
+                            app:layout_constraintBottom_toBottomOf="parent"
+                            app:layout_constraintEnd_toEndOf="parent"
+                            app:layout_constraintHorizontal_bias="0.501"
+                            app:layout_constraintStart_toStartOf="parent"
+                            app:layout_constraintTop_toTopOf="parent"
+                            app:layout_constraintVertical_bias="0.046">
+
+                            <TextView
+                                android:id="@+id/glassesStatusText"
+                                android:layout_width="wrap_content"
+                                android:layout_height="match_parent"
+                                android:text="Glasses On"
+                                android:textColor="#1FED93"
+                                android:textStyle="bold" />
+
+                        </FrameLayout>
+
+                        <ImageView
+                            android:id="@+id/imageView"
+                            android:layout_width="wrap_content"
+                            android:layout_height="@dimen/image_height_second_card"
+                            android:scaleType="fitCenter"
+                            android:src="@drawable/glass"
+                            app:layout_constraintEnd_toEndOf="parent"
+                            app:layout_constraintStart_toStartOf="parent"
+                            app:layout_constraintTop_toBottomOf="@id/frameLayout" />
+
+                        <!-- New section for Text and Toggle -->
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/layout_margin_top_cards"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal"
+                            app:layout_constraintTop_toBottomOf="@id/imageView">
+
+                            <LinearLayout
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:orientation="vertical">
+
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginBottom="@dimen/margin_bottom_second_card"
+                                    android:paddingStart="@dimen/linear_layout_padding"
+                                    android:paddingEnd="@dimen/linear_layout_padding"
+                                    android:text="Track Glasses Removal"
+                                    android:textColor="#226d94" />
+
+                                <TextView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginBottom="@dimen/margin_bottom_text"
+                                    android:paddingStart="@dimen/linear_layout_padding"
+                                    android:paddingEnd="@dimen/linear_layout_padding"
+                                    android:text="Know when the patient takes off the glasses"
+                                    android:textColor="#7d7d7d"
+                                    android:textSize="@dimen/text_small" />
+                            </LinearLayout>
+
+                            <Switch
+                                android:id="@+id/toggle_switch"
+                                android:layout_width="wrap_content"
+                                android:layout_height="@dimen/layout_height_toggle"
+                                android:paddingStart="@dimen/padding_start_switch"
+                                android:paddingEnd="@dimen/linear_layout_padding"
+                                android:thumbTint="@color/white"
+                                android:trackTint="@color/switch_track_color"
+                                android:checked="true"
+                                tools:ignore="UseSwitchCompatOrMaterialXml" />
+
+                        </LinearLayout>
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+                </androidx.cardview.widget.CardView>
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/firstCard"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/layout_height_third_card"
+                android:layout_margin="@dimen/card_margin"
+                app:cardBackgroundColor="@android:color/white"
+                app:cardCornerRadius="@dimen/card_corner_radius"
+                app:cardElevation="@dimen/card_elevation"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/secondCard">
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent">
+
+                    <TextView
+                        android:id="@+id/medication_tracker"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="18dp"
+                        android:layout_marginTop="@dimen/text_margin_top"
+                        android:layout_marginEnd="@dimen/margin_end"
+                        android:padding="@dimen/padding_text"
+                        android:text="Medication Tracker"
+                        android:textColor="#000000"
+                        android:textStyle="bold"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" /> <!-- Center vertically -->
+
+                    <Button
+                        android:id="@+id/btnViewAllMed"
+                        android:layout_width="70dp"
+                        android:layout_height="48dp"
+                        android:background="@android:color/transparent"
+                        android:layout_marginStart="18dp"
+                        android:layout_marginTop="@dimen/text_margin_top"
+                        android:layout_marginEnd="@dimen/margin_end"
+                        android:padding="0dp"
+                        android:text="View All"
+                        android:textColor="#226d94"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+
+
+                    <androidx.cardview.widget.CardView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/layout_margin_top_cards"
+                        android:background="@drawable/card_border"
+                        app:cardBackgroundColor="#ecf5fc"
+                        app:cardCornerRadius="@dimen/card_corner_radius"
+                        app:cardElevation="0dp"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/medication_tracker">
+
+
+                        <androidx.constraintlayout.widget.ConstraintLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:background="#FFFFFF">
+
+
+                            <!-- "Today" Text -->
+                            <TextView
+                                android:id="@+id/todayText"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="20dp"
+                                android:layout_marginTop="@dimen/layout_text_margin"
+                                android:text="Today"
+                                android:textColor="#226d94"
+                                android:textStyle="bold"
+                                app:layout_constraintStart_toStartOf="parent"
+                                app:layout_constraintTop_toTopOf="parent" />
+
+                            <!-- First white rectangle with text and CheckBox -->
+                            <androidx.constraintlayout.widget.ConstraintLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="@dimen/margin_start_rectangles"
+                                android:layout_marginTop="8dp"
+                                android:layout_marginEnd="@dimen/margin_start_rectangles"
+                                android:background="#FFFFFF"
+                                app:layout_constraintStart_toStartOf="parent"
+                                app:layout_constraintTop_toBottomOf="@id/todayText">
+
+                                <!-- Text before the first CheckBox -->
+                                <TextView
+                                    android:id="@+id/firstTaskText"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginStart="@dimen/card_margin"
+                                    android:layout_marginTop="@dimen/layout_text_margin"
+                                    android:text="Donepezil"
+                                    android:textColor="#000000"
+                                    app:layout_constraintStart_toStartOf="parent"
+                                    app:layout_constraintTop_toTopOf="parent" />
+
+                                <TextView
+                                    android:id="@+id/firstTaskDescription"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginStart="@dimen/card_margin"
+                                    android:layout_marginTop="0dp"
+                                    android:text="2 pills"
+                                    android:textColor="#1F7696"
+                                    android:textSize="@dimen/text_small"
+                                    app:layout_constraintStart_toStartOf="parent"
+                                    app:layout_constraintTop_toBottomOf="@id/firstTaskText" />
+
+                                <CheckBox
+                                    android:layout_width="@dimen/layout_width_toggle"
+                                    android:layout_height="@dimen/layout_height_toggle"
+                                    android:layout_marginTop="0dp"
+                                    android:layout_marginEnd="@dimen/layout_margin_end_toggle"
+                                    app:layout_constraintEnd_toEndOf="parent"
+                                    app:layout_constraintTop_toTopOf="parent" />
+                            </androidx.constraintlayout.widget.ConstraintLayout>
+
+                            <!-- Second white rectangle with rounded bottom corners and CheckBox -->
+                            <androidx.constraintlayout.widget.ConstraintLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="@dimen/margin_start_rectangles"
+                                android:layout_marginTop="64dp"
+                                android:layout_marginEnd="@dimen/margin_start_rectangles"
+                                app:layout_constraintStart_toStartOf="parent"
+                                app:layout_constraintTop_toBottomOf="@id/todayText"
+                                tools:ignore="TextSizeCheck">
+
+                                <!-- Text before the second CheckBox -->
+                                <TextView
+                                    android:id="@+id/secondTaskText"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginStart="@dimen/card_margin"
+                                    android:layout_marginTop="@dimen/layout_margin_top_cards"
+                                    android:text="Memantine"
+                                    android:textColor="#000000"
+                                    app:layout_constraintStart_toStartOf="parent"
+                                    app:layout_constraintTop_toTopOf="parent" />
+
+                                <TextView
+                                    android:id="@+id/secondTaskDescription"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginStart="@dimen/card_margin"
+                                    android:layout_marginTop="0dp"
+                                    android:text="2 pills"
+                                    android:textColor="#1F7696"
+                                    android:textSize="@dimen/text_small"
+                                    app:layout_constraintStart_toStartOf="parent"
+                                    app:layout_constraintTop_toBottomOf="@id/secondTaskText" />
+
+
+                                <!-- Second CheckBox -->
+                                <CheckBox
+                                    android:layout_width="@dimen/layout_width_toggle"
+                                    android:layout_height="@dimen/layout_height_toggle"
+                                    android:layout_marginTop="0dp"
+                                    android:layout_marginEnd="@dimen/layout_margin_end_toggle"
+                                    app:layout_constraintEnd_toEndOf="parent"
+                                    app:layout_constraintTop_toTopOf="parent" />
+
+
+                            </androidx.constraintlayout.widget.ConstraintLayout>
+
+                        </androidx.constraintlayout.widget.ConstraintLayout>
+                    </androidx.cardview.widget.CardView>
+
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/previous_view"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="@dimen/card_margin"
+                app:cardBackgroundColor="@android:color/white"
+                app:cardCornerRadius="@dimen/card_corner_radius"
+                app:cardElevation="@dimen/card_elevation"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/firstCard">
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <TextView
+                        android:id="@+id/medication_tracker2"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="18dp"
+                        android:layout_marginTop="@dimen/text_margin_top"
+                        android:layout_marginEnd="@dimen/margin_end"
+                        android:padding="@dimen/padding_text"
+                        android:text="Caregivers"
+                        android:textColor="#000000"
+                        android:textStyle="bold"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <Button
+                        android:id="@+id/btnViewAllCare"
+                        android:layout_width="70dp"
+                        android:layout_height="48dp"
+                        android:background="@android:color/transparent"
+                        android:layout_marginStart="18dp"
+                        android:layout_marginTop="@dimen/text_margin_top"
+                        android:layout_marginEnd="@dimen/margin_end"
+                        android:padding="0dp"
+                        android:text="View All"
+                        android:textColor="#226d94"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <HorizontalScrollView
+                        android:id="@+id/horizontal_scroll_caregivers"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/card_margin"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/medication_tracker2">
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal">
+
+                            <!-- Caregiver 1 -->
+                            <androidx.cardview.widget.CardView
+                                android:layout_width="@dimen/layout_width_cards"
+                                android:layout_height="wrap_content"
+                                app:cardBackgroundColor="#fff6ec"
+                                android:layout_margin="@dimen/layout_margin_cards"
+                                app:cardCornerRadius="15dp"
+                                app:cardElevation="@dimen/card_elevation">
+
+                                <LinearLayout
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:orientation="vertical"
+                                    android:padding="@dimen/frame_layout_padding">
+
+                                    <!-- Caregiver Image -->
+                                    <ImageView
+                                        android:id="@+id/caregiver_image"
+                                        android:layout_width="match_parent"
+                                        android:layout_height="@dimen/layout_height_image"
+                                        android:scaleType="fitCenter"
+                                        android:src="@drawable/caregiver0"
+                                        />
+
+
+
+                                    <!-- Caregiver Name -->
+
+                                    <TextView
+                                        android:id="@+id/caregiver_status"
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:layout_gravity="center"
+                                        android:layout_marginTop="@dimen/layout_margin_cards"
+                                        android:text="Available"
+                                        android:textColor="@android:color/holo_green_dark"
+                                        android:textStyle="bold" />
+
+                                    <TextView
+                                        android:id="@+id/caregiver_name"
+                                        android:layout_width="match_parent"
+                                        android:layout_height="wrap_content"
+                                        android:layout_marginTop="@dimen/margin_top_text"
+                                        android:text="Ahmad Saad"
+                                        android:textAlignment="center"
+                                        android:textStyle="bold" />
+
+                                    <!-- Caregiver Email -->
+                                    <TextView
+                                        android:id="@+id/caregiver_email"
+                                        android:layout_width="match_parent"
+                                        android:layout_height="wrap_content"
+                                        android:text="Ahmad@user.com"
+                                        android:textAlignment="center" />
+
+                                    <!-- Call Button -->
+                                    <Button
+                                        android:layout_width="150dp"
+                                        android:layout_height="wrap_content"
+                                        android:layout_gravity="center"
+                                        android:backgroundTint="#80669900"
+                                        android:textColor="#FFFFFF"
+                                        android:layout_marginTop="@dimen/layout_margin_top_toggle"
+                                        android:text="Quick Call"/>
+
+
+                                </LinearLayout>
+
+                            </androidx.cardview.widget.CardView>
+
+                            <androidx.cardview.widget.CardView
+                                android:layout_width="@dimen/layout_width_cards"
+                                android:layout_height="wrap_content"
+                                app:cardBackgroundColor="#fff6ec"
+                                android:layout_margin="@dimen/layout_margin_cards"
+                                app:cardCornerRadius="@dimen/small_radius_card"
+                                app:cardElevation="@dimen/card_elevation">
+
+                                <LinearLayout
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:orientation="vertical"
+                                    android:padding="@dimen/frame_layout_padding">
+
+                                    <!-- Caregiver Image -->
+                                    <ImageView
+                                        android:layout_width="match_parent"
+                                        android:layout_height="@dimen/layout_height_image"
+                                        android:scaleType="fitCenter"
+                                        android:src="@drawable/caregiver1" />
+
+                                    <!-- Availability Status -->
+                                    <TextView
+                                        android:id="@+id/caregiver_status2"
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:layout_gravity="center"
+                                        android:layout_marginTop="@dimen/layout_margin_cards"
+                                        android:text="Available"
+                                        android:textColor="@android:color/holo_green_dark"
+                                        android:textStyle="bold" />
+
+                                    <!-- Caregiver Name -->
+                                    <TextView
+                                        android:layout_width="match_parent"
+                                        android:layout_height="wrap_content"
+                                        android:layout_marginTop="@dimen/margin_top_text"
+                                        android:text="Roza Khaled"
+                                        android:textAlignment="center"
+                                        android:textStyle="bold" />
+
+                                    <!-- Caregiver Email -->
+                                    <TextView
+                                        android:layout_width="match_parent"
+                                        android:layout_height="wrap_content"
+                                        android:text="Roza@user.com"
+                                        android:textAlignment="center" />
+
+                                    <!-- Call Button -->
+                                    <Button
+                                        android:layout_width="150dp"
+                                        android:layout_height="wrap_content"
+                                        android:layout_gravity="center"
+                                        android:backgroundTint="#80669900"
+                                        android:textColor="#FFFFFF"
+                                        android:layout_marginTop="@dimen/layout_margin_top_toggle"
+                                        android:text="Quick Call" />
+
+
+                                </LinearLayout>
+
+                            </androidx.cardview.widget.CardView>
+
+                            <androidx.cardview.widget.CardView
+                                android:layout_width="@dimen/layout_width_cards"
+                                android:layout_height="wrap_content"
+                                app:cardBackgroundColor="#fff6ec"
+                                android:layout_margin="@dimen/layout_margin_cards"
+                                app:cardCornerRadius="@dimen/small_radius_card"
+                                app:cardElevation="@dimen/card_elevation">
+
+                                <LinearLayout
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:orientation="vertical"
+                                    android:padding="@dimen/frame_layout_padding">
+
+                                    <!-- Caregiver Image -->
+                                    <ImageView
+                                        android:layout_width="match_parent"
+                                        android:layout_height="@dimen/layout_height_image"
+                                        android:scaleType="fitCenter"
+                                        android:src="@drawable/baraaabosaif" />
+
+                                    <!-- Availability Status -->
+                                    <TextView
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:layout_gravity="center"
+                                        android:layout_marginTop="@dimen/layout_margin_cards"
+                                        android:text="Available"
+                                        android:textColor="@android:color/holo_green_dark"
+                                        android:textStyle="bold" />
+
+                                    <!-- Caregiver Name -->
+                                    <TextView
+                                        android:layout_width="match_parent"
+                                        android:layout_height="wrap_content"
+                                        android:layout_marginTop="@dimen/margin_top_text"
+                                        android:text="Baraa Abosaif"
+                                        android:textAlignment="center"
+                                        android:textStyle="bold" />
+
+                                    <!-- Caregiver Email -->
+                                    <TextView
+                                        android:layout_width="match_parent"
+                                        android:layout_height="wrap_content"
+                                        android:text="baraa@user.com"
+                                        android:textAlignment="center" />
+
+                                    <!-- Call Button -->
+                                    <Button
+                                        android:layout_width="150dp"
+                                        android:layout_height="wrap_content"
+                                        android:layout_gravity="center"
+                                        android:backgroundTint="#80669900"
+                                        android:textColor="#FFFFFF"
+                                        android:layout_marginTop="@dimen/layout_margin_top_toggle"
+                                        android:text="Quick Call" />
+
+
+                                </LinearLayout>
+
+                            </androidx.cardview.widget.CardView>
+
+                            <!-- You can add more caregivers by duplicating the CardView inside the LinearLayout -->
+
+                        </LinearLayout>
+
+                    </HorizontalScrollView>
+
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="0dp"
+                android:layout_height="@dimen/last_card_height"
+                android:layout_margin="@dimen/card_margin"
+                app:cardBackgroundColor="@android:color/white"
+                app:cardCornerRadius="@dimen/card_corner_radius"
+                app:cardElevation="@dimen/card_elevation"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/previous_view">
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent">
+
+                    <TextView
+                        android:id="@+id/medication_tracker_2"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="18dp"
+                        android:layout_marginTop="@dimen/text_margin_top"
+                        android:layout_marginEnd="@dimen/margin_end"
+                        android:padding="@dimen/padding_text"
+                        android:text="Community"
+                        android:textColor="#000000"
+                        android:textStyle="bold"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" /> <!-- Center vertically -->
+
+
+                    <Button
+                        android:id="@+id/btnViewAllCommunity"
+                        android:layout_width="70dp"
+                        android:layout_height="40dp"
+                        android:background="@android:color/transparent"
+                        android:layout_marginStart="18dp"
+                        android:layout_marginTop="@dimen/text_margin_top"
+                        android:layout_marginEnd="@dimen/margin_end"
+                        android:padding="0dp"
+                        android:text="View All"
+                        android:textColor="#226d94"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <androidx.constraintlayout.widget.ConstraintLayout
+                        android:id="@+id/communitycard1"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="@dimen/margin_start_rectangles"
+                        android:layout_marginTop="@dimen/margin_top_layout"
+                        android:background="#FFFFFF"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/medication_tracker_2">
+
+                        <ImageView
+                            android:id="@+id/caregiver_image_1"
+                            android:layout_width="@dimen/image_width_last_card"
+                            android:layout_height="@dimen/image_height_last_card"
+                            android:layout_marginStart="@dimen/image_margin_last_card"
+                            android:layout_marginTop="@dimen/image_margin_last_card"
+                            android:src="@drawable/ayaaldokom"
+                            app:layout_constraintStart_toStartOf="parent"
+                            app:layout_constraintTop_toTopOf="parent" />
+
+                        <TextView
+                            android:id="@+id/firstTaskText2"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="@dimen/card_margin"
+                            android:layout_marginTop="@dimen/layout_text_margin"
+                            android:text="Aya Ahmed"
+                            android:textColor="#1F7696"
+                            android:textSize="@dimen/text_medium"
+                            app:layout_constraintStart_toEndOf="@id/caregiver_image_1"
+                            app:layout_constraintTop_toTopOf="parent" />
+
+                        <TextView
+                            android:id="@+id/firstTaskDescription2"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="@dimen/card_margin"
+                            android:layout_marginTop="@dimen/layout_margin_top_text"
+                            android:text="Sister"
+                            android:textColor="#59595C"
+                            android:textSize="@dimen/text_small"
+                            app:layout_constraintStart_toEndOf="@id/caregiver_image_1"
+                            app:layout_constraintTop_toBottomOf="@id/firstTaskText2" />
+
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+
+                    <androidx.constraintlayout.widget.ConstraintLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="@dimen/margin_start_rectangles"
+                        android:layout_marginTop="@dimen/margin_top_layout"
+                        android:background="#FFFFFF"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/communitycard1">
+
+
+                        <ImageView
+                            android:id="@+id/caregiver_image_2"
+                            android:layout_width="@dimen/image_width_last_card"
+                            android:layout_height="@dimen/image_height_last_card"
+                            android:layout_marginStart="@dimen/image_margin_last_card"
+                            android:layout_marginTop="@dimen/image_margin_last_card"
+                            android:src="@drawable/ahmadaldokom"
+                            app:layout_constraintStart_toStartOf="parent"
+                            app:layout_constraintTop_toTopOf="parent" />
+
+                        <TextView
+                            android:id="@+id/secondTaskText3"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="@dimen/card_margin"
+                            android:layout_marginTop="@dimen/layout_text_margin"
+                            android:text="Ahmed Bashiti"
+                            android:textColor="#1F7696"
+                            android:textSize="@dimen/text_medium"
+                            app:layout_constraintStart_toEndOf="@id/caregiver_image_2"
+                            app:layout_constraintTop_toTopOf="parent" />
+
+                        <TextView
+                            android:id="@+id/secondTaskDescription3"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="@dimen/card_margin"
+                            android:layout_marginTop="@dimen/layout_margin_top_text"
+                            android:text="Brother"
+                            android:textColor="#59595C"
+                            android:textSize="@dimen/text_small"
+                            app:layout_constraintStart_toEndOf="@id/caregiver_image_2"
+                            app:layout_constraintTop_toBottomOf="@id/secondTaskText3" />
+
+                        <androidx.constraintlayout.widget.Guideline
+                            android:id="@+id/guideline9"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical"
+                            app:layout_constraintGuide_begin="20dp" />
+
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+            </androidx.cardview.widget.CardView>
+
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </ScrollView>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

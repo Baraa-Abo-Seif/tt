@@ -1,0 +1,289 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#DCE1EC"
+    android:paddingLeft="20sp"
+    android:paddingRight="20sp"
+    android:fitsSystemWindows="true"
+    tools:context=".AddCaregiverActivity">
+
+    <RelativeLayout
+        android:layout_marginTop="40dp"
+        android:layout_marginStart="20dp"
+        android:layout_marginEnd="20dp"
+        android:padding="20dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_vertical">
+
+        <ImageView
+            android:id="@+id/backButton"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/arrow_back"
+            android:layout_alignParentStart="true"
+            android:contentDescription="Back"
+            android:clickable="true"
+            android:focusable="true"
+            tools:ignore="HardcodedText" />
+
+        <TextView
+            android:id="@+id/headerTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Alzheimer Aid"
+            android:textSize="20sp"
+            android:textColor="#1E1A25"
+            android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+
+    <!-- ScrollView wrapping the main content -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:paddingTop="10dp"
+        android:paddingBottom="10dp">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                tools:ignore="MissingConstraints">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="15dp">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:textColor="#1E1A25"
+                        android:layout_marginStart="5dp"
+                        android:layout_marginTop="15dp"
+                        android:textSize="30sp"
+                        android:textStyle="bold"
+                        android:text="Add Caregiver"
+                        android:fontFamily="sans-serif"
+                        tools:ignore="HardcodedText" />
+                </LinearLayout>
+
+                <!-- Profile Image Section -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:gravity="center_vertical"
+                    android:orientation="vertical">
+
+                    <ImageView
+                        android:id="@+id/profileImage"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:background="@drawable/frame_5avatar"
+                        android:contentDescription="Profile Image"
+                        android:padding="60sp"
+                        android:src="@drawable/baseline_photo_camera_24"
+                        tools:ignore="HardcodedText" />
+
+                    <ImageView
+                        android:id="@+id/editIcon"
+                        android:layout_width="32dp"
+                        android:layout_height="32dp"
+                        android:layout_gravity="center"
+                        android:layout_marginStart="60dp"
+                        android:layout_marginTop="-35dp"
+                        android:contentDescription="Edit Icon"
+                        android:src="@drawable/ellipse_19editimageicon"
+                        tools:ignore="HardcodedText" />
+
+                    <ImageView
+                        android:id="@+id/editIconPin"
+                        android:layout_width="23dp"
+                        android:layout_height="23dp"
+                        android:layout_gravity="center"
+                        android:layout_marginStart="60dp"
+                        android:layout_marginTop="-28dp"
+                        android:contentDescription="Edit Icon Pin"
+                        android:src="@drawable/editeditimageicon"
+                        tools:ignore="HardcodedText" />
+                </LinearLayout>
+
+                <!-- Input Label -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="20dp"
+                    android:layout_marginTop="15dp"
+                    android:textColor="#404042"
+                    android:text="Caregiver Name"
+                    android:layout_marginRight="20dp"
+                    tools:ignore="HardcodedText" />
+
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:layout_marginLeft="20dp"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginRight="20dp"
+                    app:cardBackgroundColor="@color/white"
+                    app:cardCornerRadius="8dp"
+                    app:strokeColor="#D1D4D4"
+                    app:strokeWidth="1dp">
+
+                    <EditText
+                        android:id="@+id/inputField"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:autofillHints="test"
+                        android:background="@android:color/transparent"
+                        android:hint="Enter the caregiver name"
+                        android:inputType="textEmailAddress"
+                        android:paddingLeft="16dp"
+                        android:paddingTop="12dp"
+                        android:paddingRight="16dp"
+                        android:paddingBottom="12dp"
+                        android:textColor="#1F7696"
+                        android:textColorHint="#D1D4D4"
+                        android:textSize="16sp"
+                        tools:ignore="HardcodedText" />
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- Input Label -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="20dp"
+                    android:layout_marginTop="15dp"
+                    android:textColor="#404042"
+                    android:text="email"
+                    android:layout_marginRight="20dp"
+                    tools:ignore="HardcodedText" />
+
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:layout_marginLeft="20dp"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginRight="20dp"
+                    app:cardBackgroundColor="@color/white"
+                    app:cardCornerRadius="8dp"
+                    app:strokeColor="#D1D4D4"
+                    app:strokeWidth="1dp">
+
+                    <EditText
+                        android:id="@+id/inputFieldEmail"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:autofillHints="test"
+                        android:background="@android:color/transparent"
+                        android:hint="e.g example@email.com"
+                        android:inputType="textEmailAddress"
+                        android:paddingLeft="16dp"
+                        android:paddingTop="12dp"
+                        android:paddingRight="16dp"
+                        android:paddingBottom="12dp"
+                        android:textColor="#1F7696"
+                        android:textColorHint="#D1D4D4"
+                        android:textSize="16sp"
+                        tools:ignore="HardcodedText" />
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- Input Label -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="20dp"
+                    android:layout_marginTop="15dp"
+                    android:textColor="#404042"
+                    android:text="Mobile number"
+                    android:layout_marginRight="20dp"
+                    tools:ignore="HardcodedText" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:orientation="horizontal">
+
+                    <!-- Country Code -->
+                    <com.google.android.material.card.MaterialCardView
+                        android:layout_width="100dp"
+                        android:layout_height="match_parent"
+                        android:layout_marginLeft="20dp"
+                        android:layout_marginTop="10dp"
+                        android:layout_marginRight="20dp"
+                        app:cardBackgroundColor="@color/white"
+                        app:cardCornerRadius="8dp"
+                        app:strokeColor="#D1D4D4"
+                        app:strokeWidth="1dp">
+
+                        <Spinner
+                            android:id="@+id/countryCode"
+                            android:layout_width="100dp"
+                            android:layout_height="48dp"
+                            android:entries="@array/country_codes"
+                            android:fontFamily="sans-serif"
+                            android:padding="12dp"
+                            android:spinnerMode="dropdown" />
+
+                    </com.google.android.material.card.MaterialCardView>
+
+                    <!-- Phone Number -->
+                    <com.google.android.material.card.MaterialCardView
+                        android:layout_width="match_parent"
+                        android:layout_height="48dp"
+                        android:layout_marginLeft="20dp"
+                        android:layout_marginTop="10dp"
+                        android:layout_marginRight="20dp"
+                        app:cardBackgroundColor="#FFFFFF"
+                        app:cardCornerRadius="8dp"
+                        app:strokeColor="#D1D4D4"
+                        app:strokeWidth="2dp">
+
+                        <EditText
+                            android:id="@+id/mobileNumber"
+                            android:layout_width="match_parent"
+                            android:layout_height="48dp"
+                            android:background="@null"
+                            android:fontFamily="sans-serif"
+                            android:hint="790451147"
+                            android:gravity="center_vertical"
+                            android:inputType="phone"
+                            android:padding="12dp"
+                            android:textColor="#1F7696"
+                            android:textSize="16sp"
+                            tools:ignore="HardcodedText" />
+                    </com.google.android.material.card.MaterialCardView>
+                </LinearLayout>
+            </LinearLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </ScrollView>
+
+    <!-- Submit Button -->
+    <Button
+        android:id="@+id/submitButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="30dp"
+        android:layout_marginEnd="30dp"
+        android:backgroundTint="#1F7696"
+        android:paddingTop="15dp"
+        android:paddingBottom="15dp"
+        android:text="Confirm"
+        android:textColor="@android:color/white"
+        android:textSize="20sp"
+        tools:ignore="HardcodedText" />
+
+</LinearLayout>
